@@ -1,0 +1,11 @@
+qiskit-quantuminspire
+qiskit
+qiskit_aer
+jupyterlab
+notebook
+matplotlib
+pandas
+pylatexenc
+numpy
+tabulate
+progresscirq
